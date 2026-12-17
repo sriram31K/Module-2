@@ -1,3 +1,13 @@
+
+    else: 
+
+        print("The given number {} is not a palindrome".format(num))
+```
+## Output
+
+<img width="593" height="114" alt="image" src="https://github.com/user-attachments/assets/fbc45cbf-8cf2-47de-947f-58a2e7d476f2" />
+
+## Result
 # 🔺 Looping(Patterns)-Pascal's Triangle Generator in Python
 
 This project demonstrates a simple Python program to generate **Pascal’s Triangle**, where the number of rows is provided by the user.
@@ -53,3 +63,4 @@ for i in range(num_rows):
 ## Result
 
 Thus, the program has been successfully executed
+Thus, the program has been successfully executed .
